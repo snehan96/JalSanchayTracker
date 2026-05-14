@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "868440982293",
+    "project_id": "jalsanchaytracker-666ee",
+    "storage_bucket": "jalsanchaytracker-666ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868440982293:android:2cf047293435bc79959f1c",
+        "android_client_info": {
+          "package_name": "com.mindmatrix.jalsanchaytracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCYxoqwf0cIev3Yzr_-RaI4abmTvDZObI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
